@@ -6,6 +6,8 @@
 
 **An open coding agent by [Dejoiy](https://dejoiy.com).** Works with every major AI provider and any open-source model, writes real files with a live preview, follows 28 built-in skills, and drives its own cloud browser.
 
+[![CI](https://github.com/partnersdejoiy-hash/diji-coding-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/partnersdejoiy-hash/diji-coding-agent/actions/workflows/ci.yml) [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Good first issues](https://img.shields.io/github/issues/partnersdejoiy-hash/diji-coding-agent/good%20first%20issue)](https://github.com/partnersdejoiy-hash/diji-coding-agent/labels/good%20first%20issue)
+
 **Live: [diji-pi.vercel.app](https://diji-pi.vercel.app)** · [**Deploy your own on Vercel**](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fpartnersdejoiy-hash%2Fdiji-coding-agent&root-directory=web&project-name=diji) · [Run the server on Oracle Cloud (free)](#2-cloud-server-on-oracle-always-free)
 
 </div>
@@ -152,6 +154,10 @@ Chat apps status and the WhatsApp QR code live at `https://<server>/channels.htm
 - The proxy blocks private, loopback and cloud-metadata addresses for custom model URLs and inside the cloud browser (including redirects and sub-requests).
 - Upstream error messages are passed through with anything that looks like a key redacted.
 - Model output is rendered as escaped Markdown; the live preview runs in a sandboxed iframe without same-origin access.
+
+## Contributing
+
+Contributions are very welcome, and no build step means you can start in minutes. The easiest first PR is a new skill: one Markdown file plus one line in `web/skills/index.json`. Pick a [good first issue](https://github.com/partnersdejoiy-hash/diji-coding-agent/labels/good%20first%20issue), read [CONTRIBUTING.md](CONTRIBUTING.md), and say hi in the issue. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md) and report security problems privately ([SECURITY.md](SECURITY.md)).
 
 ## License
 
